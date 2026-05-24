@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Pr8-9task2</title>
+</head>
+
+<body>
+
+    <h2 id="quote">Натисни кнопку, щоб побачити вислів</h2>
+
+    <button onclick="showQuote('О. Пахльовська', 'Раби — це нація, котра не має Слова. Тому й не зможе захистить себе.')">
+        О. Пахльовська
+    </button>
+
+    <button onclick="showQuote('І. Репін', 'Відчуваю й усвідомлюю, яка це красива й легка українська мова.')">
+        І. Репін
+    </button>
+
+    <button onclick="showQuote('Олександр Олесь', 'Для всіх ти мертва і смішна, Для всіх ти бідна і нещасна, Моя Україно прекрасна, Пісень і волі сторона.')">
+        Олександр Олесь
+    </button>
+
+    <button onclick="showQuote('Л. Толстой', 'Слово є вчинок.')">
+        Л. Толстой
+    </button>
+
+    <button onclick="showQuote('А. Міцкевич', 'Народна пісня — духовне обличчя нації.')">
+        А. Міцкевич
+    </button>
+
+    <script>
+
+        function showQuote(author, text) {
+
+            // 1. спочатку змінюємо h2
+            document.getElementById("quote").innerText = text;
+
+            // 2. потім показуємо alert
+            alert("Це вислів автора: " + author);
+
+        }
+
+    </script>
+
+</body>
+</html>
